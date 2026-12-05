@@ -2,6 +2,8 @@
 
 This guide explains how to extend the **Yet Another Radio** GNOME Shell extension (`yetanotherradio@io.github.buddysirjava`) so that clicking its track-copy icon not only copies the artist and song title to your clipboard, but also appends, deduplicates, and alphabetically sorts the track inside a Markdown file stored on a WebDAV mount (e.g., `~/Koofr/radio-faves.md`), complete with automatic offline queuing and shell helper functions.
 
+
+![screenshot](https://github.com/lsct133/YetAnotherRadio/blob/master/assets/faves-screenshot.png?raw=true)
 ---
 
 ## Why Patch the Extension Directly?
